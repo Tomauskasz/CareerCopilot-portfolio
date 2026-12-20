@@ -1,0 +1,110 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ai-cv-assistant"
+version = "0.1.0"
+description = "AI CV Assistant bootstrap and core contracts."
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "docling",
+  "httpx",
+  "lingua-language-detector",
+  "numpy",
+  "openai",
+  "pandas",
+  "pydantic>=2.10.0",
+  "pydantic-settings>=2.6.0",
+  "python-docx>=1.2.0",
+  "python-dotenv",
+  "reportlab>=4.4.10",
+  "sentence-transformers",
+  "streamlit",
+  "tenacity",
+]
+
+[dependency-groups]
+dev = [
+  "deepeval",
+  "prek",
+  "pydoclint",
+  "pyright",
+  "pytest>=8.3.0",
+  "radon",
+  "refurb",
+  "ruff>=0.8.0",
+  "skylos",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ai_cv_assistant"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+  "E",
+  "F",
+  "I",
+  "B",
+  "D",
+  "S",
+  "UP",
+]
+ignore = [
+  "D100",
+  "D101",
+  "D102",
+  "D103",
+  "D104",
+  "D105",
+  "D106",
+  "D107",
+  "D202",
+  "D203",
+  "D212",
+  "D401",
+  "D413",
+  "E501",
+  "S101",
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "pep257"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+
+[tool.pyright]
+pythonVersion = "3.11"
+venvPath = "."
+venv = ".venv"
+include = ["src", "tests"]
+typeCheckingMode = "standard"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = "-ra --import-mode=importlib"
+markers = [
+  "live_eval: opt-in DeepEval runs that require OPENAI_API_KEY and RUN_LIVE_EVALS=1",
+]
+
+[tool.pydoclint]
+style = "google"
+exclude = "(^|[\\/])(\\.git|\\.venv|data|tests)([\\/]|$)"
+arg-type-hints-in-docstring = false
+skip-checking-short-docstrings = true
+allow-init-docstring = true
+check-return-types = false
+check-yield-types = false
+check-class-attributes = false
+should-document-star-arguments = false
+check-style-mismatch = false
+check-docstring-first-line-ending = false
+require-return-section-when-returning-nothing = false

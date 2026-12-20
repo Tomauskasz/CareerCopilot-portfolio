@@ -1,0 +1,62 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff-check
+        name: ruff check
+        entry: uv run ruff check --fix .
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: refurb
+        name: refurb
+        entry: uv run refurb
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: pyc-cleaner
+        name: clean python cache
+        entry: uv run python -c "from pathlib import Path; import shutil; [shutil.rmtree(path, ignore_errors=True) for path in Path('.').rglob('__pycache__')]"
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: ruff-format
+        name: ruff format
+        entry: uv run ruff format .
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: pyright
+        name: pyright
+        entry: uv run pyright
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: pydoclint
+        name: pydoclint
+        entry: uv run pydoclint --config=pyproject.toml src
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: skylos
+        name: skylos dead code
+        entry: uv run skylos src --no-grep-verify
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: radon
+        name: radon complexity
+        entry: uv run radon cc -x C -a src
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: pytest
+        name: pytest
+        entry: uv run pytest
+        language: system
+        pass_filenames: false
+        always_run: true
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: end-of-file-fixer
+      - id: trailing-whitespace

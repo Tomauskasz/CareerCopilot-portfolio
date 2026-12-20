@@ -1,0 +1,17 @@
+Ava Thompson
+Product Analytics Analyst
+
+Summary
+Product analyst with SQL, dashboarding, and KPI reporting experience for product teams.
+
+Experience
+Product Analytics Analyst, Northwind Apps, 2022-08 to Present
+- Built weekly KPI dashboards for product leaders.
+- Automated SQL reporting for recurring growth reviews.
+- Partnered with product managers on launch analytics updates.
+
+Data Analyst, Bright Retail, 2020-02 to 2022-07
+- Cleaned CSV exports and documented recurring reporting logic.
+
+Skills
+SQL, Dashboarding, KPI Reporting, Streamlit

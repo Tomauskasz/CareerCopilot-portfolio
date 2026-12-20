@@ -1,0 +1,8 @@
+Product Analytics Analyst
+
+We are looking for an analyst to support product KPI dashboards, SQL reporting, and experiment readouts.
+
+Requirements
+- Strong SQL and dashboard development
+- Ability to explain experiment results to product stakeholders
+- Preferred: Tableau or Streamlit exposure

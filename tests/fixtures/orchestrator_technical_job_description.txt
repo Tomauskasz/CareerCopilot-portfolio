@@ -1,0 +1,9 @@
+Senior Analytics Engineer
+
+We need an analytics engineer who can own warehouse transformations, support experimentation, and partner with product leaders.
+
+Requirements
+- Strong SQL and Python
+- dbt and Airflow pipeline experience
+- Ability to explain experiment results to product stakeholders
+- Preferred: semantic modeling and BI dashboard support

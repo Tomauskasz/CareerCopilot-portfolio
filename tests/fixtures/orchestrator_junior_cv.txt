@@ -1,0 +1,19 @@
+Maya Chen
+Junior Data Analyst
+
+Summary
+Junior analyst with internship and freelance reporting experience using Excel, SQL, and Tableau.
+
+Experience
+Analytics Intern, Northwind Retail, 2024-06 to 2024-12
+- Built weekly sales dashboards for store managers.
+- Cleaned CSV exports and wrote SQL queries for recurring reports.
+
+Freelance Reporting Assistant, 2023-09 to 2024-05
+- Created Excel trackers for small business revenue and inventory trends.
+
+Education
+BSc Business Analytics, City University, 2021-09 to 2024-05
+
+Skills
+SQL, Excel, Tableau, Data Cleaning, Dashboarding

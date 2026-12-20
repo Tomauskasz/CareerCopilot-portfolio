@@ -1,0 +1,8 @@
+Reporting Tooling Analyst
+
+We need someone to own SQL reporting and dashboard delivery for leadership updates.
+
+Requirements
+- Strong SQL and dashboard development
+- Ability to document reporting logic for recurring reviews
+- Preferred: Tableau exposure for shared reporting views

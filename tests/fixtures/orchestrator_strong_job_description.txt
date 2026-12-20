@@ -1,0 +1,9 @@
+Business Intelligence Analyst
+
+This role supports executive dashboards, SQL-based analysis, KPI design, and experimentation support.
+
+Requirements
+- Advanced SQL and dashboard development
+- Ability to define KPI frameworks for leadership
+- Experience with experimentation or A/B test readouts
+- Preferred: Tableau or Power BI and stakeholder storytelling

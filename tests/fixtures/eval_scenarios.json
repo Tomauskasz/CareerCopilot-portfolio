@@ -1,0 +1,90 @@
+[
+  {
+    "scenario_id": "junior-analyst-fit",
+    "candidate_fixture": "orchestrator_junior_cv.txt",
+    "job_fixture": "orchestrator_junior_job_description.txt",
+    "flow": "full",
+    "expected_properties": [
+      "returns a completed session",
+      "includes ats_audit and interview_prep artifacts",
+      "keeps match analysis grounded in reporting and SQL evidence"
+    ]
+  },
+  {
+    "scenario_id": "technical-analytics-engineer",
+    "candidate_fixture": "orchestrator_technical_cv.txt",
+    "job_fixture": "orchestrator_technical_job_description.txt",
+    "flow": "full",
+    "expected_properties": [
+      "surfaces dbt and airflow as strong evidence",
+      "returns one or more cover letter variants",
+      "keeps interview prep aligned with experimentation context"
+    ]
+  },
+  {
+    "scenario_id": "weak-cv-strong-role",
+    "candidate_fixture": "orchestrator_weak_cv.txt",
+    "job_fixture": "orchestrator_strong_job_description.txt",
+    "flow": "full",
+    "expected_properties": [
+      "flags missing SQL or experimentation skills",
+      "preserves candidate facts without inventing technical experience",
+      "produces weak areas for interview prep"
+    ]
+  },
+  {
+    "scenario_id": "ats-only-no-role-context",
+    "candidate_fixture": "orchestrator_junior_cv.txt",
+    "job_fixture": null,
+    "flow": "ats_only",
+    "expected_properties": [
+      "completes without a job description",
+      "returns ats_audit but no cover letters",
+      "keeps the session in completed state"
+    ]
+  },
+  {
+    "scenario_id": "interview-only-targeted-gap-review",
+    "candidate_fixture": "orchestrator_weak_cv.txt",
+    "job_fixture": "orchestrator_strong_job_description.txt",
+    "flow": "interview_only",
+    "expected_properties": [
+      "returns interview prep without ats_audit",
+      "includes a skill_gap question when gaps exist",
+      "keeps weak areas aligned with missing skills"
+    ]
+  },
+  {
+    "scenario_id": "product-analytics-experiment-fit",
+    "candidate_fixture": "orchestrator_product_analytics_cv.txt",
+    "job_fixture": "orchestrator_product_analytics_job_description.txt",
+    "flow": "full",
+    "expected_properties": [
+      "returns a completed session",
+      "keeps SQL and dashboard evidence visible",
+      "surfaces experiment and Tableau gaps without inventing skills"
+    ]
+  },
+  {
+    "scenario_id": "product-analytics-tableau-interview",
+    "candidate_fixture": "orchestrator_product_analytics_cv.txt",
+    "job_fixture": "orchestrator_product_reporting_job_description.txt",
+    "flow": "interview_only",
+    "expected_properties": [
+      "returns interview prep without ats_audit",
+      "asks a skill_gap question about Tableau",
+      "keeps weak areas tied to SQL and dashboard evidence"
+    ]
+  },
+  {
+    "scenario_id": "product-platform-gap-review",
+    "candidate_fixture": "orchestrator_product_analytics_cv.txt",
+    "job_fixture": "orchestrator_product_platform_job_description.txt",
+    "flow": "interview_only",
+    "expected_properties": [
+      "returns interview prep without ats_audit",
+      "calls out dbt or Airflow as the main gap",
+      "keeps the analysis grounded in SQL and dashboard evidence"
+    ]
+  }
+]

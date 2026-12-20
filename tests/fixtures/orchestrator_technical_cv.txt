@@ -1,0 +1,17 @@
+Jordan Alvarez
+Analytics Engineer
+
+Summary
+Analytics engineer with Python, SQL, dbt, and warehouse modeling experience for product and revenue teams.
+
+Experience
+Analytics Engineer, Orbit Labs, 2022-02 to Present
+- Built dbt models for customer, billing, and engagement data.
+- Maintained Airflow-scheduled reporting pipelines.
+- Partnered with product managers on experiment readouts.
+
+Senior Data Analyst, Beacon Health, 2019-01 to 2022-01
+- Delivered Tableau dashboards and KPI definitions for leadership reviews.
+
+Skills
+Python, SQL, dbt, Airflow, Tableau, Experiment Analysis, Data Modeling

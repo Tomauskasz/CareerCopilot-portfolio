@@ -1,0 +1,9 @@
+Junior Data Analyst
+
+We are hiring an entry-level analyst to support weekly reporting, dashboard updates, spreadsheet hygiene, and ad hoc SQL analysis.
+
+Requirements
+- Strong Excel and SQL fundamentals
+- Ability to build simple dashboards for business stakeholders
+- Comfort with cleaning exported data and documenting findings
+- Preferred: Tableau exposure

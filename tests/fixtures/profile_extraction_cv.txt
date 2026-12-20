@@ -1,0 +1,21 @@
+Jane Doe
+Data Analyst
+Warsaw, Poland
+jane.doe@example.com
+
+Summary
+Data analyst with Python and SQL experience delivering KPI dashboards and business reporting.
+
+Experience
+Data Analyst | Example Corp | 2023-01 to Present
+- Built weekly KPI dashboards for leadership.
+- Automated SQL reporting for recurring business reviews.
+
+Education
+BSc in Economics | University of Warsaw | 2019-10 to 2022-06
+
+Skills
+Python, SQL, Streamlit
+
+Languages
+English, Polish

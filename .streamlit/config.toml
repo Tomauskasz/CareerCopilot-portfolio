@@ -1,0 +1,111 @@
+[theme]
+base = "light"
+primaryColor = "#495745"
+backgroundColor = "#F8F1E7"
+secondaryBackgroundColor = "#EFE3D5"
+textColor = "#2A241C"
+linkColor = "#6A537D"
+linkUnderline = true
+codeTextColor = "#394237"
+codeBackgroundColor = "#EDE3D7"
+font = "sans-serif"
+headingFont = "serif"
+baseFontSize = 16
+baseFontWeight = 400
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+baseRadius = "0.875rem"
+buttonRadius = "0.875rem"
+borderColor = "#D8C8B7"
+dataframeBorderColor = "#D8C8B7"
+dataframeHeaderBackgroundColor = "#EDE3D7"
+showWidgetBorder = true
+showSidebarBorder = true
+
+redColor = "#8D4D5A"
+redBackgroundColor = "#F2E6E9"
+redTextColor = "#6D3946"
+orangeColor = "#966126"
+orangeBackgroundColor = "#F5E7D7"
+orangeTextColor = "#5B3A17"
+yellowColor = "#8A6820"
+yellowBackgroundColor = "#F6EED5"
+yellowTextColor = "#664B10"
+greenColor = "#315B45"
+greenBackgroundColor = "#E7F0EA"
+greenTextColor = "#254332"
+blueColor = "#4A6874"
+blueBackgroundColor = "#E6EEF1"
+blueTextColor = "#39515A"
+violetColor = "#6A537D"
+violetBackgroundColor = "#EDE7F2"
+violetTextColor = "#4B3E57"
+grayColor = "#625A4D"
+grayBackgroundColor = "#EDE3D7"
+grayTextColor = "#524A3F"
+
+chartCategoricalColors = [
+  "#495745",
+  "#966126",
+  "#6A537D",
+  "#315B45",
+  "#4A6874",
+  "#625A4D",
+]
+chartSequentialColors = [
+  "#F8F1E7",
+  "#F1E7DA",
+  "#E6D8C7",
+  "#D8C2AA",
+  "#C2A78B",
+  "#A48768",
+  "#876C52",
+  "#6D5846",
+  "#564539",
+  "#41342B",
+]
+chartDivergingColors = [
+  "#7B3E4A",
+  "#975563",
+  "#B97582",
+  "#D5A7AF",
+  "#EED1D6",
+  "#D9E8EC",
+  "#B7CED6",
+  "#90AEB9",
+  "#698A97",
+  "#486773",
+]
+
+[theme.sidebar]
+primaryColor = "#495745"
+backgroundColor = "#EFE3D5"
+secondaryBackgroundColor = "#FDF7EF"
+textColor = "#2A241C"
+linkColor = "#6A537D"
+codeTextColor = "#394237"
+codeBackgroundColor = "#EDE3D7"
+borderColor = "#D8C8B7"
+dataframeBorderColor = "#D8C8B7"
+dataframeHeaderBackgroundColor = "#EDE3D7"
+showWidgetBorder = true
+redColor = "#8D4D5A"
+redBackgroundColor = "#F2E6E9"
+redTextColor = "#6D3946"
+orangeColor = "#966126"
+orangeBackgroundColor = "#F5E7D7"
+orangeTextColor = "#5B3A17"
+yellowColor = "#8A6820"
+yellowBackgroundColor = "#F6EED5"
+yellowTextColor = "#664B10"
+greenColor = "#315B45"
+greenBackgroundColor = "#E7F0EA"
+greenTextColor = "#254332"
+blueColor = "#4A6874"
+blueBackgroundColor = "#E6EEF1"
+blueTextColor = "#39515A"
+violetColor = "#6A537D"
+violetBackgroundColor = "#EDE7F2"
+violetTextColor = "#4B3E57"
+grayColor = "#625A4D"
+grayBackgroundColor = "#EDE3D7"
+grayTextColor = "#524A3F"

@@ -1,0 +1,9 @@
+Data Platform Analyst
+
+We are looking for an analyst to support warehouse transformations, SQL reporting, and pipeline ownership.
+
+Requirements
+- Strong SQL and dashboard development
+- dbt model maintenance or warehouse transformation experience
+- Airflow pipeline ownership
+- Preferred: semantic modeling or Tableau exposure
